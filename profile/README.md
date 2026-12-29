@@ -14,6 +14,7 @@ Tomewright repairs damaged ePubs and fills in their missing details, right in yo
 
 - **Repairs files** that readers call damaged or invalid: cut-short downloads, broken pages, missing contents lists and more.
 - **Finds the details** in one click: title, author, series and number, cover, description, publisher, date, tags, ISBN and others.
+- **Checks over 20 book databases,** including national libraries, Wikidata and manga databases. Google Books can be added with a free key.
 - **Handles many books at once.** Add a whole folder, check the matches, then download the fixed set.
 - **Works with your library.** Series and other details are written the way Calibre and Kavita read them.
 
@@ -25,7 +26,7 @@ Tomewright repairs damaged ePubs and fills in their missing details, right in yo
 
 ## Private by design
 
-Your books never leave your computer. Only a title, author, ISBN or ASIN is sent to look a book up, and your original files are never changed.
+Your books never leave your computer. Only a title, author, language, ISBN or ASIN is sent to look a book up, and your original files are never changed.
 
 ## Good to know
 
