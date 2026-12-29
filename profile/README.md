@@ -26,3 +26,5 @@ Your books never leave your computer. Only a title, author, ISBN or ASIN is sent
 Tomewright can't restore text that is no longer in a file, and it does not remove DRM. It tells you when either is the problem.
 
 Tomewright is provided as is, without support or warranty. The code is [open source](https://github.com/tomewright/tomewright.github.io) under the MIT licence, so you are free to change it or run your own copy.
+
+If Tomewright saved you some time, you can [support it on Ko-fi](https://ko-fi.com/christianjameswatkins).
