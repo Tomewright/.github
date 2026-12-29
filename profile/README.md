@@ -17,6 +17,12 @@ Tomewright repairs damaged ePubs and fills in their missing details, right in yo
 - **Handles many books at once.** Add a whole folder, check the matches, then download the fixed set.
 - **Works with your library.** Series and other details are written the way Calibre and Kavita read them.
 
+## How it works
+
+1. **Add your ePubs.** Choose files or drop a whole folder. Each book is checked and repaired straight away.
+2. **Check the matches.** Changes are marked, and you can undo any of them.
+3. **Download the fixed books**, one at a time or as a set.
+
 ## Private by design
 
 Your books never leave your computer. Only a title, author, ISBN or ASIN is sent to look a book up, and your original files are never changed.
